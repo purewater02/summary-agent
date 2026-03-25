@@ -68,6 +68,10 @@ Claude Code에서:
 - Git (커밋 분석용, 없어도 동작)
 - Python 3 (타임스탬프 파싱용, 없어도 동작)
 
+## PO/기획자용 리포트가 필요하다면
+
+코드/커밋 대신 활동 유형 분류, 의사결정 추출, 산출물 목록에 집중하는 리포트는 [activity-report](https://bitbucket.org/pay-n/activity-report) 스킬을 사용하세요.
+
 ## 팀 배포
 
 동료에게 이 저장소를 공유하고, 각자 설치 방법을 따르면 됩니다.
